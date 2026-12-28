@@ -2,9 +2,28 @@ import React from "react";
 
 export default function TicTacToe()
 {
+    const renderSquare = () =>{
+        return(
+            <button>X</button>
+        )
+    }
     return(
-        <div className="heading">
-        Tic-Tac-Toe game 
+        <div className="board">
+            <div className="board-row">
+                {renderSquare()}
+                {renderSquare()}
+                {renderSquare()}
+            </div>
+            <div className="board-row">
+                {renderSquare()}
+                {renderSquare()}
+                {renderSquare()}
+            </div>
+            <div className="board-row">
+                {renderSquare()}
+                {renderSquare()}
+                {renderSquare()}
+            </div>
         </div>
     )
 }
