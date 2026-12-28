@@ -1,15 +1,20 @@
-import React from "react";
+import React, { useState } from "react";
 
 export default function TicTacToe()
 {
+    const [board,setBoard] = useState(Array(9).fill(null))
+    const [isXTurn,setXTurn] = useState(true);
     const renderSquare = (index) =>{
         return(
-            <button className="square" onClick={()=>handleClick(index)}>X</button>
+            <button className="square" onClick={()=>handleClick(index)}>{board[index]}</button>
         )
     }
     const handleClick = (index) =>{
         console.log(index,"click");
-        
+        const newBoard =[...board];
+        newBoard[index] =  isXTurn ?'X':'O';
+        setBoard(newBoard);
+        setXTurn(!isXTurn);
     }
     return(
         <div className="board">
