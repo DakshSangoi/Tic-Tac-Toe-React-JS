@@ -10,6 +10,7 @@ export default function TicTacToe()
             <button className="square" onClick={()=>handleClick(index)}>{board[index]}</button>
         )
     }
+
     const handleClick = (index) =>{
         if (board[index] !=null)
         {
@@ -49,6 +50,9 @@ export default function TicTacToe()
         } 
         return null;
     }
+    const handleReset = () =>{
+        setBoard(Array(9).fill(null))
+    }
     return(
         <>
         <div className="board">
@@ -68,6 +72,7 @@ export default function TicTacToe()
                 {renderSquare(8)}
             </div>
         </div>
+        <button onClick={handleReset}>Reset</button>
             {winner && <div>{winner} is winner of this game </div>}
         
         </>
