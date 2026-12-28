@@ -1,4 +1,4 @@
-:root {
+/* :root {
   --text: #6b6375;
   --text-h: #08060d;
   --bg: #fff;
@@ -108,4 +108,21 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+} */
+.board
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.board-row
+{
+  display: flex;
+}
+.square
+{
+  height: 50 px;
+  width: 50px;
+  margin: 1px;
+  font-size: 24px;
 }
